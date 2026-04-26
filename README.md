@@ -81,13 +81,16 @@ npm run dev
 - [ ] Lupa password / reset via email
 
 #### Admin Panel
-- [x] Role field di DB + Prisma migration
-- [ ] Middleware proteksi `/admin/*` routes (hanya ADMIN)
-- [ ] Auth.ts include role di JWT/session
-- [ ] Halaman Proxy Management:
-  - [ ] Card status DramaBoss session (expires, heartbeat ok/fail)
-  - [ ] Form update cookie
-  - [ ] Tombol flush cache per pattern
+- [x] Role field di DB + Prisma migration (`USER` / `ADMIN`)
+- [x] Middleware proteksi `/admin/*` routes (hanya ADMIN)
+- [x] Auth.ts include role di JWT/session + TypeScript declarations
+- [x] VPS1 API routes proxy ke VPS2 admin endpoints (secret tidak exposed ke browser)
+- [x] Admin layout dengan sidebar + proteksi server-side
+- [x] Halaman Proxy Management (`/admin/proxy`):
+  - [x] Card status DramaBoss session (expires in days, color-coded)
+  - [x] Heartbeat status badge (OK / Masalah)
+  - [x] Form update cookie dengan feedback
+  - [x] Tombol flush cache per pattern (content / catalog / video)
 - [ ] Halaman User Management (list, promote to admin, delete)
 - [ ] Halaman Content Overview / stats per platform
 
