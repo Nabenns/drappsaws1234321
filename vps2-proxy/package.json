@@ -1,0 +1,28 @@
+{
+  "name": "vps2-proxy",
+  "version": "1.0.0",
+  "description": "Video proxy & bridge service",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "discover": "node tools/discover-api.js"
+  },
+  "dependencies": {
+    "@fastify/cors": "^10.0.2",
+    "@fastify/rate-limit": "^10.2.2",
+    "crypto-js": "^4.2.0",
+    "dotenv": "^16.4.5",
+    "fastify": "^5.8.5",
+    "fastify-plugin": "^4.5.1",
+    "ioredis": "^5.4.1",
+    "nanoid": "^5.0.7",
+    "node-forge": "^1.4.0",
+    "playwright": "^1.59.1",
+    "undici": "^6.19.2"
+  },
+  "devDependencies": {
+    "pino-pretty": "^11.2.1"
+  }
+}
